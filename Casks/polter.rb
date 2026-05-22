@@ -2,8 +2,8 @@ cask "polter" do
   version "1.0.1"
 
   on_arm do
-    sha256 "90f5a5195253dfff5704bc787e4e70e07be5b64d8fad42d3635dbac1ee222723"
-    url "https://github.com/LukaszOleniuk/polter.io/releases/download/v1.0.1/Polter.io_1.0.1_aarch64.dmg"
+    sha256 "a1f939f8f66d23060da08ab303d8096d142e2c74e22d65adebc4df654131f49b"
+    url "https://github.com/Polter-io/releases/releases/download/v1.0.1/Polter.io_1.0.1_aarch64.dmg"
   end
 
   on_intel do
