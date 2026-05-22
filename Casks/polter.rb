@@ -1,9 +1,9 @@
 cask "polter" do
-  version "1.0.0"
+  version "1.0.1"
 
   on_arm do
-    sha256 "PLACEHOLDER_ARM64_SHA256"
-    url "https://github.com/LukaszOleniuk/polter.io/releases/download/v#{version}/Polter.io_#{version}_aarch64.dmg"
+    sha256 "90f5a5195253dfff5704bc787e4e70e07be5b64d8fad42d3635dbac1ee222723"
+    url "https://github.com/LukaszOleniuk/polter.io/releases/download/v1.0.1/Polter.io_1.0.1_aarch64.dmg"
   end
 
   on_intel do
